@@ -1,5 +1,7 @@
 # Measuring an Individual’s Personal Cybersecurity Maturity: A Scored Instrument and Its Validation (Dataset & Tool)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24969040.svg)](https://doi.org/10.5281/zenodo.24969040)
+
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 Tento repozitár obsahuje podkladové empirické dáta, vyhodnocovací nástroj a kódovaciu knihu k vedeckému článku:  

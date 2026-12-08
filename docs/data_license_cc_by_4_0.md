@@ -50,9 +50,20 @@ The data are provided "as is", without warranty of any kind, express or implied.
 The full legal text of the CC BY 4.0 license is available at:  
 [**https://creativecommons.org/licenses/by/4.0/legalcode**](https://creativecommons.org/licenses/by/4.0/legalcode)
 
-## Odporúčaná citácia / Recommended Citation
+## Citation / Citácia
 
-Pri použití týchto dát vo vedeckej publikácii alebo inom výstupe uveďte, prosím, nasledujúcu citáciu:  
-*When using this dataset in a scientific publication or other output, please cite as follows:*
+If you use this dataset or instrument, please cite both the dataset archive and the accompanying paper:
 
-> Baráth, J., Ďulík, M., Harakaľ, M., Révay, M., & Benčík, M. (2026). *Measuring an Individual’s Personal Cybersecurity Maturity: A Scored Instrument and Its Validation* [Data set]. Armed Forces Academy of General M. R. Štefánik.
+**Dataset (Zenodo Archive – All Versions):**
+> *Authors* (2026). *Personal Cybersecurity Maturity Dataset (KIT 2027)* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24969040
+
+**BibTeX:**
+```bibtex
+@dataset{personal_cybersecurity_dataset_2026,
+  author       = {{Authors}},
+  title        = {Personal Cybersecurity Maturity Dataset},
+  year         = {2026},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.24969040},
+  url          = {[https://doi.org/10.5281/zenodo.24969040](https://doi.org/10.5281/zenodo.24969040)}
+}
