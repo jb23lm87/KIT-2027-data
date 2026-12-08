@@ -1,0 +1,57 @@
+﻿ID,Počiatočný čas,Čas dokončenia,E-mail,Meno,Čas poslednej úpravy,"Kritické účty (e-mail, banka, hlavný účet cloudu/platformy) majú zapnuté overenie viacerými faktormi (MFA Multi-Factor Authentication).","Na dôležitých službách používam rôzne, dlhé heslá alebo frázy (nepoužívam rovnaké heslo na viacerých službách).","Heslá neukladám v nezabezpečenej forme (papier pri počítači, nešifrovaná poznámka alebo súbor).",Na generovanie a ukladanie unikátnych hesiel používam správcu hesiel.,"MFA (MFA - Multi-Factor Authentication) mám zapnuté aj na sociálnych sieťach, e-shopoch, účte štátnej e-identity a účte platformy (Apple/Google/Microsoft).","Ako druhý faktor používam aplikáciu na kódy (TOTP - Time-based One-Time Password), push schválenie alebo biometriu zariadenia, nie iba SMS.","Na e-maile a finančných účtoch používam prístupový kľúč odolný voči phishingu (passkey, FIDO2, hardvérový kľúč).","Pri podozrení na únik hneď mením heslo a ukončujem aktívne relácie; aspoň raz ročne kontrolujem, či sa moje e-maily nenachádzajú v uniknutých databázach.","Dôležité súbory (fotografie, dokumenty) mám zálohované aspoň na jednom mieste mimo hlavného zariadenia.","Zálohujem pravidelne (automaticky alebo podľa plánu), nie iba občas.","Mám aspoň dve zálohy originálnych dát, na 2 rôznych typoch médií, z toho jedna záloha mimo domova.",Zálohy sú šifrované.,V posledných 12 mesiacoch som si overil(a) obnovu dát zo zálohy.,"Mám zapísaný plán obnovy prístupu k účtom a MFA pri strate telefónu (záložné kódy, náhradný kľúč) a zálohu dokladov totožnosti a kľúčových finančných dokumentov.",Operačný systém a aplikácie sa aktualizujú automaticky alebo bezodkladne na všetkých zariadeniach vrátane mobilu.,"Zariadenia sú zamknuté heslom, PIN-om alebo biometriou a majú automatický zámok obrazovky.",Na počítačoch mám aktívnu ochranu pred škodlivým softvérom (antivírus) a firewall.,Na domácom routeri mám zmenené predvolené heslo správcu a používam šifrovanie WPA2 alebo WPA3.,"Disky počítačov a mobilné zariadenia sú šifrované (BitLocker, FileVault, šifrovanie telefónu).","Aplikácie inštalujem iba z dôveryhodných zdrojov (oficiálne obchody, overení vývojári).",Pre hostí a smart zariadenia (IoT) používam samostatnú hosťovskú Wi-Fi sieť.,"Mám prehľad zariadení vrátane IoT, vypínam zbytočné funkcie (diaľková správa, UPnP) a zariadenia bez podpory vyraďujem a bezpečne z nich mažem dáta.","Poznám typické znaky phishingu a podvodných správ (naliehavosť, odkaz, príloha, falošný odosielateľ) a na odkazy z neoverených správ neklikám.","Citlivé údaje (heslo, kód zo SMS, číslo karty) neposkytujem na výzvu e-mailom, SMS ani telefonátom.","Citlivé údaje (doklady, adresa, príjem) nezverejňujem na sociálnych sieťach.","Vo verejných Wi-Fi sieťach nevykonávam citlivé operácie (banka, e-mail) bez ochrany, napríklad VPN alebo mobilné dáta.","Nastavenia súkromia na sociálnych sieťach a v aplikáciách (poloha, kontakty, reklamy) pravidelne kontrolujem a obmedzujem.","Viem, čo robiť pri kompromitácii účtu alebo zariadenia (odpojiť, zmeniť heslá, informovať banku, nahlásiť incident) a poznám príslušné kontakty.","Do verejných AI nástrojov (chatboty) nevkladám osobné, finančné, zdravotné ani dôverné pracovné údaje.",Výstupy AI považujem za neoverené a dôležité informácie si preverujem v spoľahlivom zdroji.,"Poznám riziká deepfake hlasu a videa a podvodov s klonovaným hlasom; pri nečakanej žiadosti o peniaze či údaje overím osobu iným kanálom (spätné volanie, dohodnuté kódové slovo).",V AI službách mám skontrolované nastavenia uchovávania a použitia mojich dát na trénovanie a využívam možnosti ich obmedzenia.,"Pred nasadením AI nástroja do práce alebo štúdia posúdim riziká a etiku (licencia, ochrana dát, pravidlá organizácie).","Zariadenia a nosiče s citlivými dátami nenechávam bez dozoru voľne dostupné (zamykám miestnosť alebo skrinku, v cudzom prostredí nenechávam odomknuté).","Dôležité doklady, zmluvy a záložné nosiče mám uložené na uzamykateľnom mieste alebo v trezore.",Dokumenty a nosiče s osobnými údajmi pred likvidáciou skartujem alebo bezpečne vymažem.,"Na mobile, notebooku a tablete mám zapnuté vyhľadanie zariadenia a vzdialené zamknutie alebo vymazanie.","Priestory s technikou sú chránené (alarm, kamery, detektory dymu a vody) a mám plán pre krízové situácie (požiar, povodeň, krádež) vrátane ochrany zálohy.",Vek respondenta v rokoch
+1,11/12/26 10:38:34,11/12/26 10:40:55,anonymous,,,2,1,2,2,1,1,1,1,2,2,1,0,0,1,1,2,1,1,2,2,1,2,2,1,2,1,2,1,2,1,2,1,2,1,2,1,2,1,18–24
+2,11/12/26 10:38:40,11/12/26 10:41:10,anonymous,,,2,2,2,2,0,2,0,2,2,2,0,0,0,0,1,2,2,2,0,2,0,2,2,2,2,2,0,2,2,0,2,2,2,0,2,2,2,0,18–24
+3,11/12/26 10:38:48,11/12/26 10:42:18,anonymous,,,2,2,1,2,2,2,2,1,2,2,2,1,2,2,2,2,2,2,1,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,1,1,2,1,18–24
+4,11/12/26 10:38:43,11/12/26 10:42:36,anonymous,,,2,2,2,2,2,1,2,2,2,2,0,0,2,2,1,2,2,2,1,2,0,0,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,1,18–24
+5,11/12/26 10:38:43,11/12/26 10:42:53,anonymous,,,2,0,0,0,2,2,2,1,2,1,0,0,2,0,1,2,2,2,1,2,0,0,2,2,2,2,2,0,1,1,2,2,0,2,2,2,2,,18–24
+6,11/12/26 10:38:50,11/12/26 10:42:56,anonymous,,,2,1,0,0,2,1,1,1,2,1,1,0,0,0,2,2,2,2,1,1,1,1,1,2,2,1,2,1,1,2,2,1,2,1,1,2,0,2,18–24
+7,11/12/26 10:38:31,11/12/26 10:43:54,anonymous,,,2,1,2,2,1,2,0,1,2,1,1,1,0,0,1,2,2,2,1,1,0,1,2,2,2,2,2,2,1,2,2,2,2,1,2,2,1,0,18–24
+8,11/12/26 10:38:54,11/12/26 10:44:05,anonymous,,,1,1,0,2,0,0,1,0,2,2,0,2,0,0,2,2,2,2,0,2,2,2,2,2,2,2,2,2,1,2,2,2,2,2,2,2,2,2,18–24
+9,11/12/26 10:40:25,11/12/26 10:44:56,anonymous,,,2,1,2,1,2,2,2,2,1,1,1,0,0,1,2,2,2,2,2,2,0,0,1,2,2,2,2,1,2,1,2,1,1,1,1,1,2,1,18–24
+10,11/12/26 10:38:35,11/12/26 10:45:55,anonymous,,,2,1,0,1,1,2,0,2,2,1,0,0,0,0,0,2,2,2,0,2,1,0,2,2,2,2,2,1,2,1,1,1,2,2,2,2,1,0,18–24
+11,11/12/26 10:42:55,11/12/26 10:46:42,anonymous,,,2,2,0,2,2,2,1,1,2,1,0,0,0,1,2,2,2,2,1,0,2,1,1,2,2,2,1,2,2,1,2,1,1,0,0,0,0,0,18–24
+12,11/12/26 10:48:32,11/12/26 10:51:21,anonymous,,,2,1,1,2,2,2,1,0,2,1,1,0,0,0,1,2,1,1,1,1,1,1,2,2,2,1,1,2,1,2,2,2,2,2,2,2,1,2,18–24
+13,11/12/26 10:50:05,11/12/26 10:55:58,anonymous,,,2,1,2,0,1,1,0,2,2,1,2,1,2,0,2,2,2,2,2,2,0,2,2,2,2,2,2,2,2,1,2,2,1,2,0,1,2,0,18–24
+14,11/12/26 11:22:19,11/12/26 11:30:02,anonymous,,,2,1,0,0,2,2,1,2,2,2,2,1,2,2,1,2,2,2,2,2,0,0,2,2,2,2,2,2,2,2,2,2,2,2,1,2,1,1,18–24
+15,11/12/26 22:48:53,11/12/26 22:53:43,anonymous,,,2,1,1,,2,0,,,0,0,0,0,,0,2,2,2,1,1,2,0,,1,2,2,2,1,1,2,1,1,0,1,,0,,1,,18–24
+16,11/12/26 22:53:06,11/12/26 22:59:09,anonymous,,,2,2,2,1,2,2,2,1,2,2,2,1,2,2,2,2,2,2,1,2,0,2,2,2,2,2,2,2,2,2,1,2,1,2,2,2,2,1,18–24
+17,11/13/26 8:51:51,11/13/26 9:01:59,anonymous,,,2,2,1,1,1,1,0,1,1,1,1,1,1,0,1,2,2,2,1,1,0,0,2,2,2,2,2,2,1,1,2,1,1,2,1,1,0,0,18–24
+18,11/13/26 11:23:34,11/13/26 11:32:11,anonymous,,,2,1,2,1,1,2,1,2,1,0,0,0,0,0,2,2,2,0,0,1,1,0,2,2,2,2,1,2,2,2,2,1,2,2,0,2,2,,18–24
+19,11/16/26 8:26:32,11/16/26 8:29:16,anonymous,,,2,2,0,2,2,0,1,2,1,1,1,1,1,1,2,2,2,2,1,2,1,1,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,18–24
+20,11/16/26 8:31:36,11/16/26 8:33:15,anonymous,,,1,2,,1,1,2,1,2,1,1,1,2,2,1,1,2,1,2,1,1,,1,1,2,1,1,2,2,1,2,2,1,1,1,2,1,2,2,18–24
+21,11/16/26 8:56:56,11/16/26 9:07:01,anonymous,,,2,1,0,0,0,2,0,1,2,1,1,0,0,0,2,2,1,2,0,1,,,2,2,2,2,2,2,2,2,2,2,2,2,,2,0,,18–24
+22,11/16/26 14:09:01,11/16/26 14:14:13,anonymous,,,2,1,1,0,1,1,2,2,2,2,1,2,1,1,2,2,1,2,2,2,1,1,2,2,2,2,2,2,0,2,2,1,1,2,2,1,2,2,18–24
+23,11/18/26 11:29:11,11/18/26 11:34:49,anonymous,,,2,2,2,1,1,1,2,2,2,2,1,1,2,2,2,2,2,2,2,1,1,1,2,2,2,2,1,2,2,2,2,2,2,2,2,2,2,2,18–24
+24,11/20/26 9:24:16,11/20/26 9:42:27,anonymous,,,2,2,1,1,2,2,1,2,2,1,1,0,1,0,1,2,2,1,0,2,1,1,2,2,2,2,1,2,2,2,2,2,2,2,1,1,2,0,18–24
+25,12/3/26 17:27:29,12/3/26 17:33:37,anonymous,,,2,1,0,1,2,2,2,2,1,,0,0,0,1,1,2,2,0,1,1,0,2,2,2,2,2,2,2,2,2,1,2,2,2,1,2,1,1,18–24
+26,12/7/26 9:30:40,12/7/26 9:32:41,anonymous,,,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,18–24
+27,12/7/26 9:32:39,12/7/26 9:33:22,anonymous,,,0,1,1,1,2,1,2,1,2,1,1,2,2,1,1,2,1,2,2,1,2,2,1,2,1,2,1,1,1,2,2,1,2,1,2,2,2,2,18–24
+28,12/7/26 9:32:23,12/7/26 9:34:34,anonymous,,,2,1,2,1,2,1,0,2,1,1,1,0,1,0,2,2,2,2,2,2,2,2,1,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,18–24
+29,12/7/26 9:31:15,12/7/26 9:34:53,anonymous,,,1,2,2,2,1,1,1,1,2,2,1,1,2,1,1,2,2,2,1,2,1,1,2,2,2,2,2,2,2,2,2,1,1,1,2,2,2,1,18–24
+30,12/7/26 9:31:53,12/7/26 9:35:36,anonymous,,,2,2,2,2,1,1,2,1,2,1,0,1,0,0,2,2,0,1,1,2,0,1,1,2,1,1,1,2,1,2,2,1,2,2,0,1,2,1,18–24
+31,12/7/26 9:30:22,12/7/26 9:35:39,anonymous,,,2,1,2,1,2,1,2,0,1,1,0,1,1,0,2,2,2,2,2,2,0,0,2,2,2,2,2,2,2,2,2,2,2,2,2,2,1,,18–24
+32,12/7/26 9:33:00,12/7/26 9:36:49,anonymous,,,2,1,2,2,2,2,2,,2,2,1,1,1,2,2,2,2,,2,2,,2,0,2,2,2,2,2,0,1,2,1,,2,2,,2,,18–24
+33,12/7/26 9:33:05,12/7/26 9:37:03,anonymous,,,2,1,2,2,2,2,2,1,2,1,2,1,2,1,1,2,2,2,0,0,0,0,2,2,2,2,1,2,2,2,2,0,2,1,0,0,1,0,18–24
+34,12/7/26 9:33:32,12/7/26 9:37:29,anonymous,,,2,1,2,2,1,2,1,1,2,1,1,1,1,1,2,2,2,2,1,1,0,0,2,2,2,2,2,2,1,2,2,2,2,2,0,2,0,0,18–24
+35,12/7/26 9:33:35,12/7/26 9:37:31,anonymous,,,2,1,2,2,2,2,2,1,2,2,1,0,0,1,2,2,2,1,2,2,0,1,2,2,1,2,2,2,2,2,2,1,2,2,1,2,1,1,18–24
+36,12/7/26 9:30:41,12/7/26 9:37:35,anonymous,,,2,1,2,1,2,2,1,1,2,1,0,0,0,1,2,2,2,0,0,2,0,0,2,2,2,2,1,2,1,1,2,2,1,1,0,2,1,0,18–24
+37,12/7/26 9:32:20,12/7/26 9:38:06,anonymous,,,2,2,0,1,1,1,0,2,2,1,0,0,1,1,2,2,2,1,1,2,0,0,2,2,1,2,1,1,1,2,2,2,2,2,1,1,2,0,18–24
+38,12/7/26 9:32:44,12/7/26 9:38:07,anonymous,,,2,1,2,2,2,2,0,2,2,2,1,0,0,2,2,2,2,2,2,2,0,0,1,2,2,2,2,1,0,1,1,0,0,2,0,2,2,,18–24
+39,12/7/26 9:31:42,12/7/26 9:38:14,anonymous,,,2,2,2,2,2,2,2,1,0,0,0,0,0,0,1,1,2,0,0,1,0,1,1,2,2,2,2,2,1,1,1,2,2,2,0,2,0,0,18–24
+40,12/7/26 9:32:49,12/7/26 9:39:04,anonymous,,,2,1,0,0,2,2,1,1,2,2,2,0,0,0,2,2,1,2,0,2,0,2,2,2,2,2,2,2,1,2,2,2,2,2,1,2,0,,18–24
+41,12/7/26 9:33:56,12/7/26 9:39:44,anonymous,,,1,0,2,0,0,0,2,2,0,0,0,0,0,0,2,2,2,0,2,2,0,0,1,1,2,2,1,2,0,2,2,0,2,2,0,0,2,0,18–24
+42,12/7/26 9:30:38,12/7/26 9:40:08,anonymous,,,2,1,0,0,2,2,2,2,2,2,0,2,2,0,0,2,2,2,1,2,,,2,2,2,2,2,2,1,2,2,1,1,2,,,,,18–24
+43,12/7/26 9:31:15,12/7/26 9:40:21,anonymous,,,2,1,2,2,2,1,2,,2,1,0,2,1,2,1,2,2,0,2,2,0,2,2,2,1,2,2,2,2,0,0,0,0,2,1,,2,,18–24
+44,12/7/26 9:31:34,12/7/26 9:41:15,anonymous,,,1,2,1,2,2,0,1,1,2,1,2,2,1,0,2,2,2,2,1,2,0,0,2,2,2,2,2,2,2,1,2,2,1,2,0,2,2,0,18–24
+45,12/7/26 9:38:07,12/7/26 9:44:52,anonymous,,,2,0,2,0,1,0,0,1,1,0,0,0,1,0,2,2,2,2,1,1,1,0,2,0,0,0,2,1,1,1,2,0,1,1,1,1,0,0,18–24
+46,12/7/26 9:31:59,12/7/26 9:50:02,anonymous,,,2,2,1,1,2,2,1,2,2,2,1,1,1,1,2,2,2,1,1,2,1,1,2,2,2,2,2,2,2,2,2,2,2,2,0,2,2,1,18–24
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
